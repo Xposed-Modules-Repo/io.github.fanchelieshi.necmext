@@ -66,9 +66,9 @@ NCM Extend 在客户端侧拦截这次请求，改用第三方音源拿到完整
 
 ## 截图
 
-| 主页 | 播放（无损） | 音源管理 |
+| 主页（运行状态） | 音源管理 | 净化设置 |
 | --- | --- | --- |
-| ![主页](screenshots/01-home.png) | ![播放](screenshots/02-playing-flac.png) | ![音源](screenshots/03-sources.png) |
+| ![主页](screenshots/01-home.png) | ![音源管理](screenshots/02-sources.png) | ![净化](screenshots/03-clean.png) |
 
 ## 安装
 
