@@ -4,7 +4,7 @@
 
 | 项目 | 值 |
 | --- | --- |
-| 包名 | `com.fish.necmext` |
+| 包名 | `io.github.fanchelieshi.necmext` |
 | 当前版本 | 1.4.58（versionCode 1458） |
 | 作用域 | `com.netease.cloudmusic`（网易云音乐） |
 | 框架 | LSPosed（xposedminversion 93） |
@@ -91,7 +91,7 @@ NCM Extend 在客户端侧拦截这次请求，改用第三方音源拿到完整
 
 开发者页 → 日志：
 
-- 日志回传主通道是 ContentProvider（`content://com.fish.necmext.log`）。MIUI / HyperOS 会拦跨应用唤醒，
+- 日志回传主通道是 ContentProvider（`content://io.github.fanchelieshi.necmext.log`）。MIUI / HyperOS 会拦跨应用唤醒，
   给本应用开"自启动"才能持续回传。
 - Android 11+ 分区存储下模块进程读不到网易云的 media 目录，有 root 时用 root 代读并标注"· root"。
 - 日志里 `REQ#` / `URLMAP` / `SWAP` 分别对应请求、地址映射、换源写入。
